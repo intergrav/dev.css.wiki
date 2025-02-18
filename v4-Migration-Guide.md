@@ -16,7 +16,8 @@ dev.css v4 is a new major version of dev.css that makes a lot of changes from v3
   </aside>
   <main>
     <h1>Heading</h1>
-    <p>Lorem ipsum dolor sit amet.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
   </main>
   <footer>
     .. typical footer stuff ..
