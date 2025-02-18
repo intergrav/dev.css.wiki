@@ -6,19 +6,20 @@ dev.css v4 is a new major version of dev.css that makes a lot of changes from v3
 ```html
 <body>
   <header>
-    ...
+    .. heading, nav, etc ..
   </header>
   <aside>
     <article>
-      <h1>Header</h1>
+      <h1>Sidebar</h1>
       <p>Lorem ipsum dolor sit amet.</p>
     </article>
   </aside>
   <main>
-    ...
+    <h1>Heading</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
   </main>
   <footer>
-    ...
+    .. typical footer stuff ..
   </footer>
 </body>
 ```
