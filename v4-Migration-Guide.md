@@ -24,4 +24,5 @@ dev.css v4 is a new major version of dev.css that makes a lot of changes from v3
   </footer>
 </body>
 ```
+- bg1 and bg2 colors have been swapped so you may need to update custom themes to reflect that
 - All other information on how to use elements properly is listed in the README.
